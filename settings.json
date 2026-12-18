@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "AKPAN (OWNERBOT) ",
   "bot-account": {
     "username": "imgonnacream",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "BotolSMP.aternos.me",
+    "port":"19132", 
     "version": "",
     "try-creative": false
   },
